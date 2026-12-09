@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Sở thích – Nguyễn Phú Vinh</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a href="index.html" class="logo" aria-label="Trang chủ Phú Vinh"
+          ><img src="images/logo.png" alt="Phú Vinh"
+        /></a>
+        <nav id="nav" aria-label="Điều hướng chính">
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="about.html">Giới thiệu</a></li>
+            <li><a href="school.html">Trường THPT</a></li>
+            <li>
+              <a class="on" aria-current="page" href="hobbies.html">Sở thích</a>
+            </li>
+            <li><a href="sports.html">Thể thao</a></li>
+            <li><a href="university.html">Đại học</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </nav>
+        <div class="tools">
+          <button class="icon-btn" id="menu" aria-label="Mở menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page">
+        <div class="sec">
+          <div class="wrap">
+            <div class="head">
+              <p class="tag">Sở thích</p>
+              <h2>Những điều làm mình vui mỗi ngày</h2>
+              <p class="lead">Chọn một nhóm để xem các sở thích tương ứng.</p>
+            </div>
+            <div
+              class="chips"
+              id="filters"
+              role="group"
+              aria-label="Lọc sở thích"
+            >
+              <button class="chip on" data-f="all">Tất cả</button>
+              <button class="chip" data-f="art">Nghệ thuật</button>
+              <button class="chip" data-f="tech">Công nghệ</button>
+              <button class="chip" data-f="life">Đời sống</button>
+            </div>
+            <div class="gal" id="gal">
+              <div
+                class="ph ph-btn"
+                id="musicBtn"
+                data-c="art"
+                role="button"
+                tabindex="0"
+                aria-pressed="false"
+                aria-label="Phát hoặc tạm dừng nhạc Lofi"
+              >
+                <p>
+                  <i
+                    ><img
+                      class="ic-img"
+                      src="images/sothich.png"
+                      alt="Nghe nhạc" /></i
+                  >Nghe nhạc
+                </p>
+                <input
+                  class="vol"
+                  id="musicVol"
+                  type="range"
+                  min="0"
+                  max="1"
+                  step="0.01"
+                  value="0.7"
+                  aria-label="Âm lượng nhạc Lofi"
+                />
+              </div>
+              <div class="ph" data-c="art">
+                <p>
+                  <i
+                    ><img
+                      class="ic-img"
+                      src="images/chupanh.png"
+                      alt="Chụp ảnh" /></i
+                  >Chụp ảnh
+                </p>
+              </div>
+              <div class="ph" data-c="tech">
+                <p>
+                  <i
+                    ><img
+                      class="ic-img"
+                      src="images/laptrinh.png"
+                      alt="Lập trình web" /></i
+                  >Lập trình
+                </p>
+              </div>
+              <div class="ph" data-c="tech">
+                <p>
+                  <i
+                    ><img
+                      class="ic-img"
+                      src="images/game.png"
+                      alt="Chơi game chiến thuật" /></i
+                  >Chơi game chiến thuật
+                </p>
+              </div>
+              <div class="ph" data-c="life">
+                <p>
+                  <i
+                    ><img
+                      class="ic-img"
+                      src="images/docsach.png"
+                      alt="Đọc sách" /></i
+                  >Đọc sách
+                </p>
+              </div>
+              <div class="ph" data-c="life">
+                <p>
+                  <i
+                    ><img
+                      class="ic-img"
+                      src="images/dulich.png"
+                      alt="Du lịch" /></i
+                  >Du lịch
+                </p>
+              </div>
+              <div class="ph" data-c="life">
+                <p>
+                  <i
+                    ><img
+                      class="ic-img"
+                      src="images/nauan.png"
+                      alt="Nấu ăn" /></i
+                  >Nấu ăn
+                </p>
+              </div>
+            </div>
+            <audio
+              id="lofiAudio"
+              src="audio/lofi.mp3"
+              preload="metadata"
+              loop
+            ></audio>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <a href="index.html" class="logo">PHÚ<b>VINH</b></a>
+        <span>© 2026 Nguyễn Phú Vinh. Bảo lưu mọi quyền.</span>
+        <div class="soc">
+          <a
+            href="https://www.facebook.com/share/1KU8w2n8GM/"
+            aria-label="Facebook"
+            >f</a
+          >
+          <a
+            href="https://www.instagram.com/trinhphong31/"
+            aria-label="Instagram"
+            >ig</a
+          >
+          <a href="https://github.com/vinphuaka" aria-label="GitHub">gh</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
